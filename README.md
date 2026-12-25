@@ -83,3 +83,7 @@ docker compose up -d
 ```
 
 Then push the revert, so the next `git pull` does not bring the update back.
+
+## License
+
+[MIT](LICENSE)
