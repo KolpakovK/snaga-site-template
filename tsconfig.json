@@ -1,0 +1,11 @@
+{
+	"contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }],
+	"extends": "$app/tsconfig",
+	"compilerOptions": {
+		"strict": true,
+		"noUncheckedIndexedAccess": true,
+		"allowImportingTsExtensions": true,
+		"types": ["$app/types", "node"]
+	},
+	"include": ["src", "vite.config.ts", "snaga.config.ts"]
+}

@@ -1,0 +1,8 @@
+title: Zweiter Beitrag
+slug: zweiter-beitrag
+intro: "Ein neuer Beitrag erscheint von selbst im Menü."
+editor:
+  - id: text
+    component: paragraph
+    props:
+      text: "Das Menü zeigt die fünf neuesten Beiträge."

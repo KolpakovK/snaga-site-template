@@ -1,0 +1,10 @@
+.git
+node_modules
+.svelte-kit
+build
+*.log
+.env
+.env.*
+# Mounted at run time, never baked into the image
+content
+data

@@ -1,0 +1,11 @@
+node_modules
+.svelte-kit
+build
+*.log
+.env
+.env.*
+!.env.example
+# Accounts, sessions, submissions. Never commit, back it up separately.
+data
+# Left by a write that was cut off.
+.*.tmp

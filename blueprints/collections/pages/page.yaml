@@ -1,0 +1,6 @@
+title: Page
+fields:
+  - { handle: title, type: text, required: true }
+  - { handle: slug, type: text, required: true }
+  - { handle: intro, type: textarea }
+  - { handle: editor, type: visual_editor }

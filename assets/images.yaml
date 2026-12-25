@@ -1,0 +1,3 @@
+title: Images
+types: [jpeg, png, webp, avif, gif]
+maxSize: 20

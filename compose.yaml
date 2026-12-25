@@ -1,0 +1,33 @@
+# One permanent process: do not scale this service.
+services:
+  cms:
+    build: .
+    init: true
+    restart: unless-stopped
+    # Must own the site folder on the host, otherwise the CMS cannot save.
+    user: '${SNAGA_UID:-1000}:${SNAGA_GID:-1000}'
+    environment:
+      ORIGIN: ${ORIGIN:?Copy .env.example to .env and set ORIGIN}
+      SNAGA_SECRET: ${SNAGA_SECRET:?Set SNAGA_SECRET in .env, see .env.example}
+      SNAGA_INDEXING: ${SNAGA_INDEXING:-}
+      ADDRESS_HEADER: ${ADDRESS_HEADER:-}
+      SMTP_URL: ${SMTP_URL:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      SSO_ISSUER: ${SSO_ISSUER:-}
+      SSO_CLIENT_ID: ${SSO_CLIENT_ID:-}
+      SSO_CLIENT_SECRET: ${SSO_CLIENT_SECRET:-}
+      SSO_NAME: ${SSO_NAME:-}
+      GIT_BRANCH: ${GIT_BRANCH:-}
+      GIT_TOKEN: ${GIT_TOKEN:-}
+      GIT_USERNAME: ${GIT_USERNAME:-}
+      # For each S3 disk in snaga.config.ts, here `media`:
+      # DISK_MEDIA_KEY: ${DISK_MEDIA_KEY:?}
+      # DISK_MEDIA_SECRET: ${DISK_MEDIA_SECRET:?}
+    # Local only: HTTPS and the public port belong to a reverse proxy.
+    ports:
+      - '127.0.0.1:${SNAGA_PORT:-3000}:3000'
+    volumes:
+      # The CMS writes content and `data` here, and commits when GIT_BRANCH is set.
+      - .:/site
+    # Longer than the server's own 30 s shutdown, so open requests can finish.
+    stop_grace_period: 35s

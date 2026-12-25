@@ -1,0 +1,16 @@
+title: Default
+editor:
+  - id: title
+    component: heading
+    props:
+      level: "1"
+    bind:
+      text:
+        entry: title
+  - id: intro
+    component: paragraph
+    bind:
+      text:
+        entry: intro
+  - id: body
+    component: body

@@ -1,0 +1,8 @@
+title: Erster Beitrag
+slug: erster-beitrag
+intro: "Auch Beiträge sind Dateien: Dieser ist content/blog/first-post.de.yaml."
+editor:
+  - id: text
+    component: paragraph
+    props:
+      text: "Den Text eines Beitrags schreibst du im visuellen Editor."

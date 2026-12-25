@@ -1,0 +1,8 @@
+title: Second post
+slug: second-post
+intro: "A new post appears in the menu by itself."
+editor:
+  - id: text
+    component: paragraph
+    props:
+      text: "The menu shows the five latest posts."

@@ -1,0 +1,8 @@
+items:
+  - id: about
+    entry: pages/about
+  - id: blog
+    collection: blog
+    limit: 5
+about.label: About
+blog.label: Blog

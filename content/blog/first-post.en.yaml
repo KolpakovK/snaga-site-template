@@ -1,0 +1,8 @@
+title: First post
+slug: first-post
+intro: "Posts are files too: this one is content/blog/first-post.en.yaml."
+editor:
+  - id: text
+    component: paragraph
+    props:
+      text: "Write the text of a post in the visual editor."
