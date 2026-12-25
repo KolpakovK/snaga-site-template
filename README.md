@@ -14,7 +14,7 @@ Needs Node 26 or newer and pnpm 12.
    pnpm dev
    ```
 
-3. Open <http://localhost:5173/admin> and create the administrator. The form asks for a code, which is printed in the terminal.
+3. Open <http://localhost:5173/admin> and create the administrator. The form asks for a code, which is printed in the terminal when that page is first opened. Every start gives a new code.
 4. Change the name of the site in `snaga.config.ts` and `package.json`.
 5. For one language only, remove the other from `sites` in `snaga.config.ts` and its files, such as `*.de.yaml`.
 
@@ -33,7 +33,7 @@ The server needs Git and Docker with Compose. In a clone of the repository on th
 ```sh
 cp .env.example .env          # set ORIGIN and SNAGA_SECRET
 docker compose up -d --build
-docker compose logs cms       # the code for the first administrator
+docker compose logs cms       # after opening /admin: the code for the first administrator
 ```
 
 - The site listens on `127.0.0.1:3000` only. HTTPS and outside access come from a reverse proxy such as Caddy or nginx. Behind it, set `ADDRESS_HEADER`.
