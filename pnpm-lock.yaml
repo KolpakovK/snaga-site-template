@@ -190,8 +190,8 @@ importers:
         version: 0.35.6(@types/node@26.6.12)
     devDependencies:
       '@snaga/cms':
-        specifier: github:KolpakovK/cms-by-snaga#v0.1.1
-        version: https://codeload.github.com/KolpakovK/cms-by-snaga/tar.gz/010f2a1d3da924652685411a03682384adbcf7c5(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(better-call@1.4.6(zod@4.6.7))(nanostores@1.5.5)(prosemirror-model@1.26.0)(prosemirror-state@1.4.4)(prosemirror-view@1.45.0)(sharp@0.35.6(@types/node@26.6.12))(svelte@5.63.0)(tailwindcss@4.3.5)(y-protocols@1.0.7(yjs@13.6.33))
+        specifier: github:KolpakovK/cms-by-snaga#v0.2.0
+        version: https://codeload.github.com/KolpakovK/cms-by-snaga/tar.gz/6eee53b5d515d3af7c19b094a7f9053f824ab8c8(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(better-call@1.4.6(zod@4.6.7))(nanostores@1.5.5)(prosemirror-model@1.26.0)(prosemirror-state@1.4.4)(prosemirror-view@1.45.0)(sharp@0.35.6(@types/node@26.6.12))(svelte@5.63.0)(tailwindcss@4.3.5)(y-protocols@1.0.7(yjs@13.6.33))
       '@sveltejs/adapter-node':
         specifier: ^6.0.8
         version: 6.0.8(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
@@ -535,6 +535,10 @@ packages:
     resolution: {integrity: sha512-mhnBGOEFngMqupzVZ3fN0kiDrb5SMM9mXnG3FE4FlUSR+wRlaUr1P5GGvTc7aaiZfW5ZtDwPMILuy7IyNpIE4g==}
     engines: {node: '>= 20.19.0'}
 
+  '@orama/stemmers@3.1.18':
+    resolution: {integrity: sha512-xXs5fpiUvBs4jJZtnayJmUSomdxxiwwwvTbAzPHSyI6geLM7bxXHgpVlYz4JeMBycHX8bHF7j9m7F35BxhuZ8g==}
+    engines: {node: '>= 20.0.0'}
+
   '@oxc-project/types@0.164.0':
     resolution: {integrity: sha512-1JjEcP70HexWwqyVcprAljkmeuPuX455ayiUrqnbXEt3NeN/N0+qxCkln3Gywccyd625TfmrqY3nwoLyKO6r6g==}
 
@@ -703,9 +707,9 @@ packages:
     resolution: {integrity: sha512-LelX/lcy5cjc15A86i/aNxHhB5eU7dd20QsbP0VLAf9e38+SLlsnqCCyecx3xqfGofhmX05h1J9fKRYWxw+luA==}
     engines: {node: '>=20.0.0'}
 
-  '@snaga/cms@https://codeload.github.com/KolpakovK/cms-by-snaga/tar.gz/010f2a1d3da924652685411a03682384adbcf7c5':
-    resolution: {gitHosted: true, integrity: sha512-aobWJvVvmt1n4FR/mMczl4mCwvEe/uCjrcHMkG1zIexIPMnx+PpyL3Ur6vHooALNOaM6JwW1VEmSrh4y/CHIQA==, tarball: https://codeload.github.com/KolpakovK/cms-by-snaga/tar.gz/010f2a1d3da924652685411a03682384adbcf7c5}
-    version: 0.1.1
+  '@snaga/cms@https://codeload.github.com/KolpakovK/cms-by-snaga/tar.gz/6eee53b5d515d3af7c19b094a7f9053f824ab8c8':
+    resolution: {gitHosted: true, integrity: sha512-BCF65TYUeX3Oa0h15RmYb1qkEZ544ncJ2fY5YgEY5YuVDHqiKTlXrwA+tlnylJYMQLUbFvBlog3aqr7IaIs/sQ==, tarball: https://codeload.github.com/KolpakovK/cms-by-snaga/tar.gz/6eee53b5d515d3af7c19b094a7f9053f824ab8c8}
+    version: 0.2.0
     engines: {node: '>=26'}
     hasBin: true
     peerDependencies:
@@ -1942,6 +1946,8 @@ snapshots:
 
   '@noble/hashes@2.5.1': {}
 
+  '@orama/stemmers@3.1.18': {}
+
   '@oxc-project/types@0.164.0': {}
 
   '@peculiar/asn1-android@2.11.1':
@@ -2111,7 +2117,7 @@ snapshots:
       '@peculiar/asn1-x509': 2.11.1
       '@peculiar/x509': 1.14.3
 
-  '@snaga/cms@https://codeload.github.com/KolpakovK/cms-by-snaga/tar.gz/010f2a1d3da924652685411a03682384adbcf7c5(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(better-call@1.4.6(zod@4.6.7))(nanostores@1.5.5)(prosemirror-model@1.26.0)(prosemirror-state@1.4.4)(prosemirror-view@1.45.0)(sharp@0.35.6(@types/node@26.6.12))(svelte@5.63.0)(tailwindcss@4.3.5)(y-protocols@1.0.7(yjs@13.6.33))':
+  '@snaga/cms@https://codeload.github.com/KolpakovK/cms-by-snaga/tar.gz/6eee53b5d515d3af7c19b094a7f9053f824ab8c8(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(better-call@1.4.6(zod@4.6.7))(nanostores@1.5.5)(prosemirror-model@1.26.0)(prosemirror-state@1.4.4)(prosemirror-view@1.45.0)(sharp@0.35.6(@types/node@26.6.12))(svelte@5.63.0)(tailwindcss@4.3.5)(y-protocols@1.0.7(yjs@13.6.33))':
     dependencies:
       '@better-auth/passkey': 1.7.32(@better-auth/core@1.7.32(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-call@1.4.6(zod@4.6.7))(jose@6.3.1)(kysely@0.29.10)(nanostores@1.5.5))(@better-auth/utils@0.5.3)(@better-fetch/fetch@1.3.3)(better-auth@1.7.32(@sveltejs/kit@3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0))(better-call@1.4.6(zod@4.6.7))(nanostores@1.5.5)
       '@fontsource-variable/urbanist': 5.3.1
@@ -2119,6 +2125,7 @@ snapshots:
       '@fontsource/ibm-plex-mono': 5.3.2
       '@internationalized/date': 3.12.4
       '@lucide/svelte': 1.96.0(svelte@5.63.0)
+      '@orama/stemmers': 3.1.18
       '@simplewebauthn/browser': 13.3.0
       '@simplewebauthn/server': 13.3.3
       '@sveltejs/kit': 3.7.0(@sveltejs/vite-plugin-svelte@7.4.0(svelte@5.63.0)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1)))(svelte@5.63.0)(typescript@7.1.2)(vite@8.4.6(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
