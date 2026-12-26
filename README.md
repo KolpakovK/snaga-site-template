@@ -62,16 +62,18 @@ Tools → Utilities tells when there is a new version, and shows the command.
 3. On the server, stop the site, copy `data` and start the new version:
 
    ```sh
-   git pull
+   git pull --no-rebase --ff-only
    docker compose build
    docker compose stop
    cp -a data "../data-before-0.2.0"
    docker compose up -d
    ```
 
+   If the pull fails, stop here: the build would make the old version again. Content that people changed on the server and nobody committed yet is no obstacle.
+
 ## Go back to the previous version
 
-Going back in Git does not bring the old database back, so the copy of `data` returns too. Accounts, submissions and everything else that was stored in `data` after the update are lost.
+Going back in Git does not bring the old database back, so the copy of `data` returns too. Accounts, submissions and everything else that was stored in `data` after the update are lost. Content stays as it is, but the older version does not show what only the newer one can do.
 
 ```sh
 git revert --no-edit <commit of the update>
