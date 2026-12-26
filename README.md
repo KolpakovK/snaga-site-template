@@ -26,6 +26,12 @@ Needs Node 26 or newer and pnpm 12.
 | `content`, `collections`, `blueprints`, `navigation`, `templates`, `assets` | Written by the CMS, belongs in Git |
 | `data` | Accounts, sessions and submissions. Never in Git |
 
+## Work with a coding agent
+
+`AGENTS.md` tells agents such as Claude Code, Codex and Cursor how the site is made, `.agents/skills` has steps for frequent tasks. Documents and examples for the installed version are in `node_modules/@snaga/cms`. Describe your site at the end of `AGENTS.md`.
+
+`pnpm cms validate` checks all content, `pnpm cms inspect` shows what the site is made of. `pnpm cms` lists the other commands.
+
 ## Deploy with Docker
 
 The server needs Git and Docker with Compose. In a clone of the repository on the server:
