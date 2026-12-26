@@ -57,9 +57,9 @@ Tools → Utilities tells when there is a new version, and shows the command.
 2. In a clone on your computer, install the new version, check it and commit:
 
    ```sh
-   pnpm add github:KolpakovK/cms-by-snaga#v0.2.0
+   pnpm add github:KolpakovK/cms-by-snaga#v0.3.0
    pnpm check && pnpm build
-   git commit -am "Update the CMS to 0.2.0"
+   git commit -am "Update the CMS to 0.3.0"
    git push
    ```
 
@@ -71,7 +71,7 @@ Tools → Utilities tells when there is a new version, and shows the command.
    git pull --no-rebase --ff-only
    docker compose build
    docker compose stop
-   cp -a data "../data-before-0.2.0"
+   cp -a data "../data-before-0.3.0"
    docker compose up -d
    ```
 
@@ -85,8 +85,8 @@ Going back in Git does not bring the old database back, so the copy of `data` re
 git revert --no-edit <commit of the update>
 docker compose build
 docker compose stop
-mv data ../data-after-0.2.0
-cp -a ../data-before-0.2.0 data
+mv data ../data-after-0.3.0
+cp -a ../data-before-0.3.0 data
 docker compose up -d
 ```
 
